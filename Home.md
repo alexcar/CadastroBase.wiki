@@ -17,12 +17,12 @@ O Angular versão 11.1.0 é a tecnologia usada para gerar as páginas web utiliz
 ### Camada API RESTful
 A camada API RESTful tem como objetivo trocar informações com a camada Interface do Usuário, bem como interagir com outras APIs externas ao contexto do CBI.<br />
 De uma forma bem resumida, uma API RESTful basea-se em requisições HTTP para obter, inserir, alterar e excluir dados em XML, JSON e entre outros formatos.<br />
-O Web API em .NET 5 da Microsoft é a tecnologia usada no desenvolvimento da API RESTful com a linguagem de programação C# versão 9.
+O Web API .NET 5 da Microsoft é a tecnologia usada no desenvolvimento da API RESTful com a linguagem de programação C# versão 9.
 
 ### Camada de Serviço
 A camada de Serviço tem como objetivo a orquestração das solicitações provenientes da camada API quando se deseja modificar o estado de uma informação.<br />
 Entenda por _modificar o estado_ quando se deseja incluir, alterar ou excluir uma informação.<br />
-De forma resumida, a Camada de Serviço ora ordena a Camada de Domínio processar regras de negócios, ora ordena a Camada de Dados a persistir os dados no banco de dados.<br />
+De forma resumida, a Camada de Serviço ora ordena a Camada de Domínio processar regras de negócios, ora ordena a Camada de Dados a ler e/ou persistir os dados no banco de dados.<br />
 O C# versão 9 é a linguagem de programação usada no desenvolvimento da Camada de Serviço.
 
 ### Camada de Domínio
